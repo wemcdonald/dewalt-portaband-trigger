@@ -1,0 +1,18 @@
+# Python / environment
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Raw 180MB 3D scan (exceeds GitHub 100MB limit; smoothed profiles are in scan_profiles.json)
+Mesh_Portasaw Handle.stl
+
+# Personal / legacy build artifacts & dev renders
+printable.3mf
+render_assembly_guide.py
+output/assembly_guide/
+output/renders/
+output/stl/10_*
+output/stl/11_*
+output/step/10_*
+output/step/11_*
