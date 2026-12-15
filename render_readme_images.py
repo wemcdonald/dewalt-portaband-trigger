@@ -168,7 +168,7 @@ def main():
         # Top row (left -> right)
         ("01 Right Clamp\n(M4 hex nut)", (0.04, 0.77), (25, 92, 16), "#2d3748", "white"),
         ("02 Left Clamp\n(M4×45, 4× nuts, 2× M4×16)", (0.24, 0.94), (20, -20, 18), "#2d3748", "white"),
-        ("05 Plunger\n(M4 Nyloc + M4×10 pan)", (0.50, 0.78), (5, -138, 8), "#2f855a", "#f0fff4"),
+        ("05 Plunger\n(M4 Nyloc + M4×10 cap)", (0.50, 0.78), (5, -138, 8), "#2f855a", "#f0fff4"),
         ("09b Front Washer\n+ Belleville + M4 Nyloc", (0.73, 0.94), (-30, -257, 6), "#975a16", "#fffaf0"),
         ("07 Wing Knob\n+ Spring, washers & Nyloc", (0.94, 0.77), (-30, -398, 22), "#c53030", "#fff5f5"),
         # Bottom row (left -> right)
@@ -176,7 +176,7 @@ def main():
         ("09a Back Washer", (0.29, 0.23), (-30, -81, -8), "#975a16", "#fffaf0"),
         ("04 Spiral Cam", (0.47, 0.07), (-30, -128, -20), "#0077b6", "#ebf8ff"),
         ("03 Chassis Plate\n(2× M4 nuts + text)", (0.68, 0.21), (10, -208, -18), "#4a5568", "#edf2f7"),
-        ("06 Locking Bezel\n(4× M4×20 pan)", (0.91, 0.08), (-30, -312, -22), "#6b46c1", "#faf5ff"),
+        ("06 Locking Bezel\n(4× M4×20 cap)", (0.91, 0.08), (-30, -312, -22), "#6b46c1", "#faf5ff"),
     ]
     for txt, xy_f, tip, ec, fc in callouts_1:
         add_callout_2d(ax, txt, xy_f, tip, ec=ec, fc=fc, fs=10.6)
@@ -257,7 +257,7 @@ def main():
 
     add_callout_2d(
         ax,
-        "2× M4×16 Pan Screws\n(drop into deep round pockets\ninside grip, pointing OUT)",
+        "2× M4×16 Cap Screws\n(drop into deep round pockets\ninside grip, pointing OUT)",
         (0.18, 0.85),
         (34.0, 2.0, 11.5),
         "#2f855a",
@@ -326,7 +326,7 @@ def main():
     )
     add_callout_2d(
         ax,
-        "3. 05 Plunger:\n• Slide M4 Nyloc into side slot\n• Thread M4×10 Pan Screw from\n  trigger side (smooth head pushes trigger)",
+        "3. 05 Plunger:\n• Slide M4 Nyloc into side slot\n• Thread M4×10 Cap Screw from\n  trigger side (smooth head pushes trigger)",
         (0.76, 0.86),
         (-4, -112, 8),
         "#2f855a",
@@ -386,7 +386,7 @@ def main():
 
     add_callout_2d(
         ax,
-        "1. Friction Clutch (inside hub):\n• 09b Front Washer\n• M4 Belleville / Wave Washer\n• M4 Nyloc Nut (tune drag w/ 7 mm socket)",
+        "1. Friction Clutch (inside hub):\n• 09b Front Washer\n• M4 Belleville / Wave Washer\n• M4 Nyloc (tune w/ 7 mm deep socket)",
         (0.24, 0.86),
         (-30, -80, 6),
         "#975a16",
@@ -404,7 +404,7 @@ def main():
     )
     add_callout_2d(
         ax,
-        "2. 06 Locking Bezel:\n• Big notch at 12 o'clock (OFF)\n• Fasten with 4× M4×20 Pan Screws\n  (heads bury flush in counterbores)",
+        "2. 06 Locking Bezel:\n• Big notch at 12 o'clock (OFF)\n• Fasten with 4× M4×20 Cap Screws\n  (heads bury flush in counterbores)",
         (0.25, 0.14),
         (-30, -142, -22),
         "#6b46c1",

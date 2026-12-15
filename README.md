@@ -12,28 +12,36 @@ Turn your **DEWALT 20V MAX XR Deep Cut Band Saw (DCS374B)** in a mini table into
 
 ---
 
-## Hardware Needed
+## Hardware & Tools Needed
+
+*The links below aren't necessarily the cheapest — they're just the assortment packs I bought since I like to have plenty of hardware on hand.*
 
 ### Screws
-* **M4 Hex Head Bolts** *([insert Amazon link here])*
+* [**M4 Hex Head Bolts**](https://www.amazon.com/dp/B0DC4TPB7B)
   * **1× M4 × 45 mm** — Center axle shaft
   * **2× M4 × 60 mm** — Rear hinge pin (1×) and quick-detach clamp knob (1×)
-* **M4 Pan Head Screws** *([insert Amazon link here])*
+* [**M4 Button Head Cap Screws** *(kit also includes hex nuts & flat washers)*](https://www.amazon.com/dp/B0B38YSGD7)
   * **1× M4 × 10 mm** — Trigger bumper screw (inside the plunger)
   * **2× M4 × 16 mm** — Rear chassis plate screws
   * **4× M4 × 20 mm** — Front locking bezel screws
 
-### Nuts, Washers, Spring & Glue
+### Nuts, Washers & Springs
 | Qty | Part | Where It Goes |
 | :---: | :--- | :--- |
-| **7** | **M4 Standard Hex Nuts** | 4× left clamp corners, 2× chassis plate tail, 1× right clamp |
-| **4** | **M4 Nyloc Locknuts** | 1× rear hinge, 1× plunger bumper, 1× friction clutch, 1× outer knob |
-| **3** | **M4 Flat Washers** | 2× on either end of the compression spring, 1× under outer knob Nyloc |
-| **1** | **M4 Belleville Disc Spring** *(or M4 wave washer)* | Keeps smooth, vibration-proof tension on the friction clutch |
-| **1** | **0.7 × 7 × 20 mm (10-lap) Compression Spring** | Pops the red knob back out into the `OFF` safety lock |
-| — | **Superglue** | Holds the captive nut in `01 Right Clamp` and bolt head in `08 Clamp Knob` |
+| **7** | [**M4 Standard Hex Nuts**](https://www.amazon.com/dp/B0B38YSGD7) | 4× left clamp corners, 2× chassis plate tail, 1× right clamp |
+| **4** | [**M4 Nyloc Locknuts**](https://www.amazon.com/dp/B0DFC5TLL2) | 1× rear hinge, 1× plunger bumper, 1× friction clutch, 1× outer knob |
+| **3** | [**M4 Flat Washers**](https://www.amazon.com/dp/B0B38YSGD7) | 2× on either end of the compression spring, 1× under outer knob Nyloc |
+| **1** | [**M4 Belleville Disc Spring**](https://www.amazon.com/dp/B07CSQDS7F) *(or M4 wave washer)* | Keeps smooth, vibration-proof tension on the friction clutch |
+| **1** | [**0.7 × 7 × 20 mm (10-lap) Compression Spring**](https://www.amazon.com/dp/B0BVTMNTN7) | Pops the red knob back out into the `OFF` safety lock |
 
 *(The two friction washers `09a` and `09b` are 3D-printed parts included in the files — thin cork or leather washers also work great.)*
+
+### Tools & Supplies
+* **7 mm deep socket** *(1/4" drive)* or **7 mm hollow-shaft nut driver** — required to reach the recessed friction-clutch Nyloc nut over the center bolt (a shallow socket will bottom out on the bolt threads) and to tighten the recessed outer knob nut.
+* **2.5 mm hex (Allen) key** — for the M4 button-head cap screws *(or matching driver for your screws)*.
+* **7 mm wrench or pliers** — to hold the rear hinge bolt while tightening its Nyloc nut.
+* **Superglue** — holds the captive nut in `01 Right Clamp` and bolt head in `08 Clamp Knob`.
+* **Painter's tape** *(optional)* — handy for holding the back hardware in place during Step 1.
 
 ---
 
@@ -79,7 +87,7 @@ Build the entire left-side mechanism first — you'll attach `01 Right Clamp` at
 
 1. Drop the **M4 × 45 mm hex bolt** into the center hex pocket on the back of **`02 Left Clamp`** so the threads point straight out the front.
 2. Press **4× M4 hex nuts** into the 4 corner hex pockets around the back of the circular pad.
-3. Drop **2× M4 × 16 mm pan screws** into the two deep round pockets inside the curved handle grip so their threads poke out the front. *(A small strip of painter's tape over the bolt heads keeps everything from falling out while you flip it over.)*
+3. Drop **2× M4 × 16 mm cap screws** into the two deep round pockets inside the curved handle grip so their threads poke out the front. *(A small strip of painter's tape over the bolt heads keeps everything from falling out while you flip it over.)*
 
 ---
 
@@ -93,7 +101,7 @@ Build the entire left-side mechanism first — you'll attach `01 Right Clamp` at
    * The **two flat sides** on the protruding hub sit **vertical** (facing left and right).
 3. **Prep & drop in the plunger:**
    * Slide **1× M4 Nyloc nut** into the side slot on **`05 Plunger`**.
-   * Thread the **M4 × 10 mm pan screw** in from the **trigger side** so the smooth rounded pan head sticks out toward the trigger. Leave it screwed roughly halfway in for now.
+   * Thread the **M4 × 10 mm button-head cap screw** in from the **trigger side** so the smooth rounded head sticks out toward the trigger. Leave it screwed roughly halfway in for now.
    * Set the plunger into the guide channel of `02 Left Clamp` with its rounded nose resting against the thin side of the cam.
 4. **Install `03 Chassis Plate`:**
    * Press **2× M4 hex nuts** into the two hex traps on the **front face** of the chassis tail.
@@ -107,10 +115,10 @@ Build the entire left-side mechanism first — you'll attach `01 Right Clamp` at
 
 1. **Build & tune the friction clutch** *(inside the hollow blue cam hub)*:
    * Slide **`09b Front Washer`**, then the **M4 Belleville (or wave) washer**, then **1× M4 Nyloc nut** onto the center bolt.
-   * Tighten the Nyloc nut a little at a time with a 7 mm socket until turning the cam hub feels smooth and firm — stiff enough that pushing on the plunger nose can't spin the cam backward on its own.
+   * Tighten the Nyloc nut a little at a time with a **7 mm deep socket** until turning the cam hub feels smooth and firm — stiff enough that pushing on the plunger nose can't spin the cam backward on its own.
 2. **Bolt on `06 Locking Bezel`:**
    * Place the bezel over the front of the chassis with its **big notch at 12 o'clock** (pointing straight up toward `OFF`).
-   * Fasten it with **4× M4 × 20 mm pan screws** into the 4 corner nuts you loaded in Step 1. The screw heads sit flush inside the bezel counterbores.
+   * Fasten it with **4× M4 × 20 mm cap screws** into the 4 corner nuts you loaded in Step 1. The screw heads sit flush inside the bezel counterbores.
 3. **Add the spring & `07 Wing Knob`:**
    * Stack onto the center bolt: **M4 flat washer → `0.7 × 7 × 20 mm` compression spring → M4 flat washer**.
    * Slide **`07 Wing Knob`** onto the flat-sided cam hub with the red wing pointing straight **UP (`OFF`)**.
@@ -133,15 +141,15 @@ Build the entire left-side mechanism first — you'll attach `01 Right Clamp` at
    * Open the clamshell around your DCS374B handle with the knob on the **left side**, swing it closed, and snug the red **`08 Clamp Knob`** into the right-side nut.
    * Check that DeWalt's cross-bolt lock-off button above the trigger slides freely to both left and right sides.
 4. **Dial in the trigger screw:**
-   * At **`OFF` (12 o'clock)**, make sure there is a small air gap between the plunger's **M4 × 10 mm** pan head and the trigger face (zero trigger contact).
-   * Push the knob in and turn clockwise to **`MAX` (6 o'clock)**. Turn the M4 × 10 mm pan screw in or out (unclamp briefly if needed) until the trigger reaches full pull right at `MAX` without bottoming out hard against the saw housing.
+   * At **`OFF` (12 o'clock)**, make sure there is a small air gap between the plunger's **M4 × 10 mm** screw head and the trigger face (zero trigger contact).
+   * Push the knob in and turn clockwise to **`MAX` (6 o'clock)**. Turn the M4 × 10 mm cap screw in or out (unclamp briefly if needed) until the trigger reaches full pull right at `MAX` without bottoming out hard against the saw housing.
 5. **Final check:** Return the knob to **`OFF`**, confirm it locks out cleanly, install your battery, and test the variable speed and instant counterclockwise shutoff before making your first cut.
 
 ---
 
 ## Quick Troubleshooting
 
-* **Speed creeps down while cutting:** Pop off the outer knob nut/knob and tighten the inner clutch Nyloc nut 1/8–1/4 turn with a 7 mm socket.
+* **Speed creeps down while cutting:** Pop off the outer knob nut/knob and tighten the inner clutch Nyloc nut 1/8–1/4 turn with a 7 mm deep socket.
 * **Knob is hard to turn:** Back off the inner clutch Nyloc nut 1/8 turn.
 * **Knob won't push in far enough to unlock:** Make sure the outer knob Nyloc nut isn't bottomed out against the spring coils.
 
