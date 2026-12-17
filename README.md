@@ -1,14 +1,22 @@
 # DEWALT DCS374B Rotary Variable-Speed Trigger Actuator
 
-Turn your **DEWALT 20V MAX XR Deep Cut Band Saw (DCS374B)** in a mini table into a hands-free stationary saw. This quick-detach rotary actuator clamps onto the left side of the handle so you can dial in any blade speed and keep **both hands on your workpiece**.
+Turn your **DEWALT 20V MAX XR Deep Cut Band Saw (DCS374B)** in a mini table (like a SWAG Off Road portaband table) into a hands-free stationary saw. This quick-detach rotary actuator clamps onto the left side of the handle so you can dial in any blade speed and keep **both hands on your workpiece**.
 
-![Full Exploded View](docs/images/01_exploded.png)
+| Mounted on SWAG Portaband Table | Front Close-Up (ASA + PETG) |
+| :---: | :---: |
+| ![Mounted on SWAG Table](docs/photos/02_mounted_table_closeup.jpg) | ![Front Close-Up](docs/photos/01_closeup_front.jpg) |
+
+| Full Stationary Saw Setup | Quick-Detach Clamshell & Plunger |
+| :---: | :---: |
+| ![Full Stationary Saw Setup](docs/photos/03_full_table_setup.jpg) | ![Open Clamshell Detail](docs/photos/04_clamshell_open.jpg) |
 
 ### How It Works
 * **Push-to-Turn Safety Lock (`OFF` at 12 o'clock):** When off, the red knob pops out into a locking notch so an accidental bump can't start the saw.
 * **Hands-Free Variable Speed:** Push the knob in and turn **clockwise** — up to half a turn (`MAX` at 6 o'clock) for full speed. Let go and the built-in friction clutch holds whatever speed you choose.
 * **Instant One-Motion Shutoff:** Twist or slap the red wing **counterclockwise** back to `OFF`. No pushing required — the spring pops the knob right back out into the safety lock.
 * **Quick-Detach & Safety-Friendly:** Clamps on and off in seconds with a single thumbknob, and leaves DeWalt's built-in trigger lock-off button completely clear on both sides.
+
+![Full Exploded View](docs/images/01_exploded.png)
 
 ---
 
