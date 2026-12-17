@@ -2,6 +2,8 @@
 
 Turn your **DEWALT 20V MAX XR Deep Cut Band Saw (DCS374B)** in a mini table (like a SWAG Off Road portaband table) into a hands-free stationary saw. This quick-detach rotary actuator clamps onto the left side of the handle so you can dial in any blade speed and keep **both hands on your workpiece**.
 
+**3D Model Downloads:** [Printables](https://www.printables.com/model/1962434-dewalt-dcs374b-portaband-rotary-trigger-actuator-p) · [Thingiverse](https://www.thingiverse.com/thing:7453677)
+
 | Mounted on SWAG Portaband Table | Front Close-Up (ASA + PETG) |
 | :---: | :---: |
 | ![Mounted on SWAG Table](docs/photos/02_mounted_table_closeup.jpg) | ![Front Close-Up](docs/photos/01_closeup_front.jpg) |
